@@ -42,7 +42,3 @@ I spent about six years as the sole systems administrator for a healthcare group
 - Portfolio: [rochaluis.com](https://rochaluis.com)
 - LinkedIn: [linkedin.com/in/rocha-luis](https://www.linkedin.com/in/rocha-luis)
 - Email: [luis@rochaluis.com](mailto:luis@rochaluis.com)
-
-## Operations note — restoring observability
-
-After a home-server recovery, the Grafana database backup brought back the dashboards and data sources. Prometheus scrape configuration, Loki configuration and the log shipper configuration had to be reconstructed. Restoring the dashboard layout and restoring the data path were separate milestones. My recovery drill checks both dashboard identity and a successful query against a test data source. A timed drill is pending.
