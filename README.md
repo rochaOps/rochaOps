@@ -3,7 +3,9 @@
 **Cloud Infrastructure Engineer** · AWS · Terraform · Ansible · Kubernetes · GitHub Actions
 Based in Japan · open to remote and relocation
 
-I build infrastructure the way a team runs it in production: declared in code, changed through pull requests and applied by a pipeline with short-lived credentials. Before this, I spent about six years as the sole sysadmin of a healthcare group, delivered two freelance AWS projects, and started my career as an industrial automation technician.
+I spent about six years as the sole systems administrator for a healthcare group and delivered two freelance AWS projects. Today I lead a manufacturing team in Japan and build cloud and on-premises infrastructure with Terraform and Ansible. My earlier work in industrial automation also shapes how I approach troubleshooting.
+
+[Read my résumé](https://rochaluis.com/boring_resume.html) · [Explore my Proxmox deployment pipeline](https://github.com/rochaOps/proxmox-iac-pipeline)
 
 ## Featured projects
 
@@ -40,3 +42,7 @@ I build infrastructure the way a team runs it in production: declared in code, c
 - Portfolio: [rochaluis.com](https://rochaluis.com)
 - LinkedIn: [linkedin.com/in/rocha-luis](https://www.linkedin.com/in/rocha-luis)
 - Email: [luis@rochaluis.com](mailto:luis@rochaluis.com)
+
+## Operations note — restoring observability
+
+After a home-server recovery, the Grafana database backup brought back the dashboards and data sources. Prometheus scrape configuration, Loki configuration and the log shipper configuration had to be reconstructed. Restoring the dashboard layout and restoring the data path were separate milestones. My recovery drill checks both dashboard identity and a successful query against a test data source. A timed drill is pending.
