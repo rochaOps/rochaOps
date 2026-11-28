@@ -1,0 +1,42 @@
+# Luis Rocha
+
+**Cloud Infrastructure Engineer** · AWS · Terraform · Ansible · Kubernetes · GitHub Actions
+Based in Japan · open to remote and relocation
+
+I build infrastructure the way a team runs it in production: declared in code, changed through pull requests and applied by a pipeline with short-lived credentials. Before this, I spent about six years as the sole sysadmin of a healthcare group, delivered two freelance AWS projects, and started my career as an industrial automation technician.
+
+## Featured projects
+
+| Project | What it shows |
+|---|---|
+| [**proxmox-iac-pipeline**](https://github.com/rochaOps/proxmox-iac-pipeline) | GitOps for an on-premises Proxmox lab: Terraform provisions the VMs, Ansible configures them, and GitHub Actions plans on every pull request and applies on merge. AWS OIDC and S3 remote state, no static keys. |
+| [**cloudcontent-infrastructure**](https://github.com/rochaOps/cloudcontent-infrastructure) | Terraform for CloudContent, a content platform on AWS: remote state bootstrap, GitHub OIDC with separate plan and apply roles, and private EC2 labs managed through SSM with ECR, Docker and Ansible, without public IPs, SSH or bastion hosts. |
+| [**cloudcontent-governance**](https://github.com/rochaOps/cloudcontent-governance) | AWS Organizations, IAM Identity Center and SCP guardrails in Terraform, including region and instance-type limits for the sandbox OU. |
+| [**rochaos**](https://github.com/rochaOps/rochaos) | My portfolio at [rochaluis.com](https://rochaluis.com): a terminal-style site in vanilla HTML, CSS and JavaScript, self-hosted on nginx in my homelab. |
+
+## Certifications
+
+- AWS Certified Solutions Architect – Associate (SAA-C03), 2026
+- HashiCorp Certified: Terraform Associate, 2026
+- Certified Kubernetes Administrator (CKA): in progress, exam planned for January 2027
+
+## Toolbox
+
+- **Cloud:** AWS (VPC, EC2, ECR, RDS, S3, IAM, STS, SSM, Organizations, IAM Identity Center)
+- **IaC and configuration:** Terraform, Ansible, cloud-init
+- **CI/CD:** GitHub Actions (OIDC, self-hosted runners), TFLint, ansible-lint
+- **Containers:** Docker, Kubernetes
+- **Platform and network:** Linux (Debian), Proxmox VE, OPNsense, VLANs
+- **Observability:** Prometheus, Grafana
+
+## Currently
+
+- Preparing for the CKA with hands-on labs.
+- Adding Kubernetes nodes to the homelab, provisioned by the same pipeline.
+- Moving the CloudContent workload from EC2 and Docker to Kubernetes with Argo CD, followed by Prometheus/Grafana and FinOps.
+
+## Contact
+
+- Portfolio: [rochaluis.com](https://rochaluis.com)
+- LinkedIn: [linkedin.com/in/rocha-luis](https://www.linkedin.com/in/rocha-luis)
+- Email: [luis@rochaluis.com](mailto:luis@rochaluis.com)
